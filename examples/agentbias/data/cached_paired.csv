@@ -1,0 +1,9 @@
+benchmark,candidate,baseline,gain,ci_low,ci_high
+helm_mmlu,GAVEL,single,0.0107425333490733,0.0037807183364839,0.0176559844569965
+helm_mmlu,GAVEL,vote_subset,0.0112147326171644,0.0044950206925718,0.017823891730705
+routerbench_arc-challenge,GAVEL,single,0.0,0.0,0.0
+routerbench_arc-challenge,GAVEL,vote_subset,0.0,0.0,0.0
+routerbench_hellaswag,GAVEL,single,0.011389897655992,0.0065404381971764,0.0163450515154618
+routerbench_hellaswag,GAVEL,vote_subset,0.0130406074612083,0.0083296200739081,0.0177023335223536
+routerbench_winogrande,GAVEL,single,-0.0184696569920844,-0.0290237467018469,-0.0092348284960422
+routerbench_winogrande,GAVEL,vote_subset,-0.0184696569920844,-0.0290237467018469,-0.0092348284960422

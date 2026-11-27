@@ -1,0 +1,7 @@
+feature,label,mean_abs_shap,angle
+log_income,Income,0.4870653252583363,133
+spending,School spending,0.566671684805863,-130
+gini,Gini,0.4281686712035623,180
+segregation,Segregation,0.1243510856937334,75
+single_mother,Single mothers,1.9802723281997303,-65
+ec_per_5pp,Friendship,1.805462592192109,0

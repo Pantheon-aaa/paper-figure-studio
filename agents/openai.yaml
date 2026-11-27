@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Figure Studio"
+  short_description: "Draw AgentBias panels, prediction diagnostics, and SHAP networks"
+  default_prompt: "Use $paper-figure-studio to draw a publication figure from my data in the matching reference style."

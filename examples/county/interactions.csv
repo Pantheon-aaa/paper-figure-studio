@@ -1,0 +1,16 @@
+first,second,mean_abs_interaction
+log_income,spending,0.0224108224034115
+log_income,gini,0.0262932103101593
+log_income,segregation,0.009982147758713
+log_income,single_mother,0.0417779083299695
+log_income,ec_per_5pp,0.1276575217481186
+spending,gini,0.0351638373638853
+spending,segregation,0.0002031724220682
+spending,single_mother,0.0600803690694568
+spending,ec_per_5pp,0.0289511128325495
+gini,segregation,0.0057657573349973
+gini,single_mother,0.0431997269425559
+gini,ec_per_5pp,0.0392287029132034
+segregation,single_mother,0.0053647915271562
+segregation,ec_per_5pp,0.0090015622272843
+single_mother,ec_per_5pp,0.2372178357163014
